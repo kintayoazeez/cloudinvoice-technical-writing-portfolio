@@ -1,116 +1,327 @@
+
 # CloudInvoice — Technical Writing & Content Design Portfolio
 
-An independent technical communication project by Abdulazeez Atoyebi.
+An independent technical writing and content design project for a fictional SaaS invoice approval application.
 
-## Project overview
+This portfolio demonstrates structured authoring, DITA/XML, content reuse, documentation validation, UX writing, version control and documentation publishing.
 
-CloudInvoice is a fictional SaaS invoice approval application used to demonstrate structured technical authoring, content reuse, documentation publishing, UX writing and version-controlled documentation workflows.
+## Live Documentation
 
-The project focuses on invoice rejection, correction and resubmission for approval.
+[Explore the CloudInvoice Help Center](https://kintayoazeez.github.io/cloudinvoice-technical-writing-portfolio/)
 
-## Live documentation
+The Help Center features a professional, responsive documentation interface generated from DITA source content using standalone DITA-OT.
 
-Explore the published CloudInvoice product help:
+## Project Objectives
 
-[**View CloudInvoice Help**](https://kintayoazeez.github.io/cloudinvoice-technical-writing-portfolio/)
-
-The documentation was authored using DITA/XML in Oxygen XML Editor, validated using Oxygen and standalone DITA Open Toolkit, and transformed into HTML5 using DITA-OT 4.4.1 with Eclipse Temurin Java 17.
-
-The generated documentation is hosted on GitHub Pages over HTTPS.
-
-The publishing workflow demonstrates:
-
-- Structured XML authoring
-- Single-source documentation publishing
-- Key-based content reuse
-- Cross-reference resolution
-- Command-line validation and publishing
-- Git and GitHub version control
-- Public documentation deployment
-- Documentation quality assurance
-- Third-party licensing and attribution
-
-## Project objectives
-
-- Communicate product functionality accurately and clearly.
-- Develop structured, maintainable documentation using DITA/XML.
+- Create clear, accurate and user-focused product documentation.
+- Apply structured authoring principles using DITA/XML.
 - Implement reusable content and key-based references.
-- Maintain consistent terminology across documentation and user interface content.
-- Apply version control and editorial quality assurance.
-- Transform structured source content into user-facing documentation.
+- Maintain consistency between product documentation and user interface content.
+- Apply documentation validation and quality assurance practices.
+- Manage documentation changes using Git and GitHub.
+- Publish accessible and responsive online documentation.
+- Demonstrate UX writing and content design judgment.
 
-## Tools and technologies
+## Tools and Technologies
 
 | Tool | Purpose |
-|---|---|
-| DITA/XML | Structured technical authoring |
-| Oxygen XML Editor | Authoring, validation and publishing |
-| Git | Documentation version control |
-| GitHub | Repository management and pull request workflows |
-| Markdown | Project documentation and case studies |
-| WebHelp Responsive | HTML documentation output |
+| --- | --- |
+| Oxygen XML Editor | DITA authoring and validation |
+| DITA/XML | Structured content authoring |
+| DITA-OT 4.4.1 | Documentation transformation and publishing |
+| Git | Version control and change management |
+| GitHub | Repository hosting and collaboration workflows |
+| GitHub Pages | Public documentation hosting |
+| HTML5 | Documentation output |
+| CSS | Responsive styling and visual presentation |
+| JavaScript | Interactive navigation and layout enhancement |
+| PowerShell | Publishing automation |
+| Markdown | Project documentation and UX writing case study |
 
-## Documentation samples
+## Documentation Samples
 
-- [Invoice rejection](topics/invoice-rejection.dita)
-- [Invoice correction](topics/invoice-correction.dita)
-- [DITA map](cloudinvoice-help.ditamap)
-- [Reusable content](reuse/shared-content.dita)
+| Document | Description |
+| --- | --- |
+| [DITA map](cloudinvoice-help.ditamap) | Documentation structure and key definitions |
+| [Invoice rejection](topics/invoice-rejection.dita) | Product guidance for invoice rejection |
+| [Invoice correction](topics/invoice-correction.dita) | Guidance for correcting and resubmitting rejected invoices |
+| [Reusable content](reuse/shared-content.dita) | Centrally maintained documentation content |
+| [UX writing case study](ux-writing/invoice-rejection-dialog.md) | Invoice rejection dialog content design |
 
-## Documentation architecture
+## Repository Structure
 
-The project uses a DITA map to organize concept topics, define reusable content keys and support key-based cross-references.
+    cloudinvoice-technical-writing-portfolio/
+    |
+    |-- cloudinvoice-help.ditamap
+    |
+    |-- topics/
+    |   |-- invoice-rejection.dita
+    |   |-- invoice-correction.dita
+    |
+    |-- reuse/
+    |   |-- shared-content.dita
+    |
+    |-- ux-writing/
+    |   |-- invoice-rejection-dialog.md
+    |
+    |-- customization/
+    |   |-- cloudinvoice.css
+    |   |-- cloudinvoice.js
+    |   |-- build-website.ps1
+    |
+    |-- docs/
+    |   |-- assets/
+    |   |-- topics/
+    |   |-- index.html
+    |   |-- commonltr.css
+    |   |-- commonrtl.css
+    |   |-- LICENSE.txt
+    |   |-- NOTICES.txt
+    |   |-- THIRD-PARTY-NOTICES.txt
+    |   |-- .nojekyll
+    |
+    |-- .gitignore
+    |-- README.md
 
-The rejection reason requirement is maintained in a centralized source file and referenced from the invoice rejection topic. This approach supports content consistency and maintainability.
+## Product Context
 
-## Product requirements
+CloudInvoice is a fictional SaaS application used to demonstrate documentation for invoice approval workflows.
 
-The documentation is based on the following simulated product requirements:
+The documented product requirements are:
 
 - Assigned approvers can reject submitted invoices.
-- Approvers must provide a rejection reason.
+- Approvers must provide a rejection reason when rejecting an invoice.
 - Rejected invoices are returned to employees for correction.
-- Employees can review the rejection reason, correct rejected invoices and resubmit them for approval.
+- Employees can review the rejection reason.
+- Employees can correct rejected invoices and resubmit them for approval.
 
-## UX writing and content design
+These requirements provide the foundation for both the technical documentation and the UX writing case study.
 
-The project includes independent UX writing exercises covering interface labels, confirmation dialogs, validation messages, success messages and contextual guidance.
+## Structured Authoring and Content Reuse
 
-The exercises emphasize clarity, actionability, terminology consistency and alignment with product requirements.
+The documentation uses DITA concept topics organized through a DITA map.
 
-### Featured case study
+Implemented DITA features include:
 
-[Invoice rejection dialog — UX writing case study](ux-writing/invoice-rejection-dialog.md)
+- Topic-based authoring.
+- DITA maps and topic references.
+- Unique topic and element identifiers.
+- Key definitions using `keydef`.
+- Key-based cross-references using `keyref`.
+- Reusable content using `conkeyref`.
+- Centralized maintenance of shared information.
+- Separation of source content from presentation.
 
-The case study presents a before-and-after content audit, revised interface copy, editorial rationale, stakeholder clarification questions and documentation alignment.
+The invoice rejection requirement is maintained in a shared DITA topic and reused in the invoice rejection documentation.
 
-## Version control
+This approach supports consistency and reduces unnecessary content duplication.
 
-The original private training project includes practical exercises in:
+## UX Writing and Content Design
 
-- Feature branching
-- Pull requests
-- Simulated editorial review
-- Merge conflict resolution
-- Commit recovery
-- Git stash management
+The UX writing case study examines an invoice rejection dialog and proposes clearer, more actionable interface content.
 
-This public portfolio contains a curated export of the reviewed documentation source. The original training history is maintained separately.
+The case study covers:
 
-## Quality assurance
+- Dialog titles.
+- Confirmation messages.
+- Field labels.
+- Helper text.
+- Validation messages.
+- Primary and secondary buttons.
+- Success messages.
+- Terminology consistency.
+- Accessibility considerations.
+- Stakeholder clarification questions.
+- Alignment between UI content and product documentation.
 
-The documentation workflow includes XML and DITA validation, reference verification, editorial review and inspection of published output.
+The proposed content prioritizes clarity, accuracy, conciseness, consistency and user needs.
 
-## Project scope
+[Read the complete UX writing case study](ux-writing/invoice-rejection-dialog.md).
 
-CloudInvoice is a fictional product created for independent technical writing practice. Product requirements and stakeholder reviews are simulated.
+## Professional Help Center
 
-This project is not affiliated with any commercial software provider and does not contain proprietary product documentation.
+The published documentation includes a custom responsive Help Center interface built on DITA-OT HTML5 output.
 
-## Author
+### Website Features
+
+- Professional SaaS documentation layout.
+- Consistent typography and visual hierarchy.
+- Responsive desktop, tablet and mobile presentation.
+- Expandable sidebar navigation.
+- Active page highlighting.
+- Breadcrumb navigation.
+- Interactive documentation cards.
+- Clickable header and footer navigation.
+- Keyboard navigation and visible focus indicators.
+- Skip-to-content navigation.
+- Reduced-motion support.
+- Preserved DITA content reuse and cross-references.
+
+The presentation layer is maintained separately from the DITA source content.
+
+### Website Customization
+
+| File | Purpose |
+| --- | --- |
+| [cloudinvoice.css](customization/cloudinvoice.css) | Visual styling, typography and responsive layouts |
+| [cloudinvoice.js](customization/cloudinvoice.js) | Header, sidebar, topic cards, breadcrumbs and footer |
+| [build-website.ps1](customization/build-website.ps1) | Automated DITA publishing and presentation enhancement |
+
+The publishing script generates standard DITA-OT HTML5 output and integrates the custom CSS and JavaScript assets.
+
+The original DITA-generated topic content is preserved.
+
+The navigation configuration currently supports the two documentation topics included in this project.
+
+## Documentation Quality Assurance
+
+The project applies a structured documentation QA workflow.
+
+### Source Validation
+
+- XML well-formedness checks.
+- DITA structural validation.
+- DITA map completeness checks.
+- Duplicate identifier checks.
+- Key definition and reference checks.
+- Cross-reference verification.
+- Content reuse verification.
+- Terminology and editorial review.
+
+### Publishing Verification
+
+- Review of transformation logs.
+- Verification of generated HTML5 output.
+- Inspection of rendered topic content.
+- Verification of reused content.
+- Navigation and cross-reference testing.
+- Review of third-party licensing files.
+
+### Website Testing
+
+Local browser testing covers:
+
+- Homepage and topic page rendering.
+- Header navigation.
+- Expandable sidebar sections.
+- Active page highlighting.
+- Homepage topic cards.
+- Breadcrumb navigation.
+- Internal cross-references.
+- Footer links.
+- Keyboard navigation.
+- Responsive layout behavior.
+
+These checks support documentation quality and usability without claiming formal accessibility certification or measured usability outcomes.
+
+## Version Control and Collaboration
+
+Git and GitHub are used to manage documentation and website changes.
+
+Practiced workflows include:
+
+- Repository initialization.
+- Branch-based development.
+- Staging and committing changes.
+- Reviewing file differences.
+- Pull requests.
+- Simulated documentation review.
+- Merge conflict resolution.
+- Commit recovery.
+- Reverting changes.
+- Stashing work in progress.
+- Release preparation.
+
+The public repository contains the curated portfolio project. Additional Git training exercises and simulated collaboration workflows were conducted separately.
+
+## Publishing Workflow
+
+The website is generated using standalone DITA-OT 4.4.1 and enhanced through reusable CSS, JavaScript and PowerShell automation.
+
+### Prerequisites
+
+- Windows.
+- Java Development Kit 17.
+- Standalone DITA-OT 4.4.1.
+- Git.
+- PowerShell.
+
+The current publishing script expects DITA-OT to be installed in:
+
+    %USERPROFILE%\dita-ot-4.4.1
+
+### Generate the Website
+
+From the repository root, run:
+
+    powershell -NoProfile -ExecutionPolicy Bypass -File customization\build-website.ps1
+
+The publishing script:
+
+1. Locates the DITA map and DITA-OT installation.
+2. Removes previous temporary styled build output.
+3. Generates standard HTML5 documentation.
+4. Copies the custom CSS and JavaScript assets.
+5. Integrates the presentation assets into the generated pages.
+6. Preserves the required third-party licensing files.
+7. Creates the GitHub Pages `.nojekyll` file.
+8. Opens the generated homepage for local review.
+
+The generated website is available in:
+
+    out/styled-html5/
+
+### Prepare for Deployment
+
+After reviewing and testing the generated website, copy the output into the GitHub Pages publishing directory:
+
+    xcopy "out\styled-html5\*" "docs\" /E /H /I /Y
+
+Review the resulting changes before committing them.
+
+For this project, GitHub Pages publishes the `/docs` directory from the `main` branch.
+
+The DITA source remains the authoritative source for product documentation. Generated HTML files are maintained through the publishing workflow.
+
+## Third-Party Licensing
+
+The published documentation uses standalone DITA-OT HTML5 output and associated stylesheets.
+
+Relevant third-party licensing and attribution information is preserved in:
+
+- [License](docs/LICENSE.txt)
+- [Notices](docs/NOTICES.txt)
+- [Third-party notices](docs/THIRD-PARTY-NOTICES.txt)
+
+## Demonstrated Competencies
+
+- Technical writing.
+- Structured authoring.
+- DITA/XML.
+- Oxygen XML Editor.
+- Topic-based documentation.
+- Content reuse.
+- Information architecture.
+- UX writing.
+- Content design.
+- Terminology consistency.
+- Documentation quality assurance.
+- Git and GitHub workflows.
+- Documentation publishing.
+- Responsive documentation design.
+- Publishing automation.
+
+## About the Author
 
 **Abdulazeez Atoyebi**
 
-Technical Writing | DITA/XML | UX Writing | Content Design | AI Evaluation
-
 Tampere, Finland
+
+Engineering and ICT background with experience in AI content evaluation, academic research, technical writing and structured documentation.
+
+Interested in technical writing, content design, SaaS documentation and AI-assisted documentation workflows.
+
+- [GitHub profile](https://github.com/kintayoazeez)
+- [Technical writing portfolio](https://github.com/kintayoazeez/cloudinvoice-technical-writing-portfolio)
+- [Live documentation](https://kintayoazeez.github.io/cloudinvoice-technical-writing-portfolio/)
+- [UX writing case study](ux-writing/invoice-rejection-dialog.md)

@@ -1,0 +1,552 @@
+
+/* =========================================
+   CloudInvoice Help Center
+   Professional documentation stylesheet
+   ========================================= */
+
+/* Design tokens */
+
+:root {
+    --navy: #142d48;
+    --blue: #1d4ed8;
+    --blue-light: #eff6ff;
+    --background: #f1f5f9;
+    --surface: #ffffff;
+    --text: #334155;
+    --muted: #64748b;
+    --border: #dbe3ec;
+    --radius: 12px;
+}
+
+/* Global styles */
+
+* {
+    box-sizing: border-box;
+}
+
+html {
+    scroll-behavior: smooth;
+}
+
+body {
+    margin: 0;
+    background: var(--background);
+    color: var(--text);
+    font-family: "Segoe UI", Arial, sans-serif;
+    font-size: 16px;
+    line-height: 1.75;
+    overflow-wrap: break-word;
+}
+
+/* =========================================
+   Typography
+   ========================================= */
+
+h1,
+h2,
+h3,
+h4 {
+    color: var(--navy);
+    line-height: 1.3;
+    font-weight: 650;
+}
+
+h1,
+.site-main h1.topictitle1 {
+    font-size: clamp(1.9rem, 4vw, 2.5rem);
+    letter-spacing: -0.035em;
+    line-height: 1.3;
+    margin: 0 0 24px;
+}
+
+h2 {
+    font-size: 1.5rem;
+    margin-top: 32px;
+}
+
+h3 {
+    font-size: 1.2rem;
+}
+
+p {
+    margin: 0 0 20px;
+}
+
+.shortdesc {
+    color: var(--muted);
+    font-size: 1.1rem;
+    padding-bottom: 20px;
+    border-bottom: 1px solid var(--border);
+    margin-bottom: 28px;
+}
+
+/* =========================================
+   Links and accessibility
+   ========================================= */
+
+a,
+a:visited {
+    color: var(--blue);
+    text-underline-offset: 4px;
+}
+
+a:hover {
+    color: var(--navy);
+}
+
+a:focus-visible,
+button:focus-visible,
+summary:focus-visible {
+    outline: 3px solid var(--blue);
+    outline-offset: 4px;
+}
+
+/* =========================================
+   Header
+   ========================================= */
+
+.site-header {
+    background: var(--navy);
+    color: white;
+    padding: 18px 32px;
+}
+
+.header-inner {
+    max-width: 1440px;
+    margin: auto;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 20px;
+    flex-wrap: wrap;
+}
+
+.site-brand,
+.site-brand:visited {
+    color: white;
+    text-decoration: none;
+    font-size: 1.4rem;
+    font-weight: 700;
+    letter-spacing: -0.03em;
+    border-radius: 6px;
+}
+
+.site-header .site-label,
+.site-header .site-label:visited {
+    color: #e2e8f0;
+    font-size: 0.9rem;
+    text-decoration: none;
+    padding: 8px 14px;
+    border-radius: 6px;
+    transition: background 0.2s;
+}
+
+.site-header .site-label:hover,
+.site-header .site-brand:hover {
+    color: #ffffff;
+    background: rgba(255, 255, 255, 0.12);
+}
+
+.site-header a:focus-visible {
+    outline: 3px solid #ffffff;
+    outline-offset: 4px;
+}
+
+/* =========================================
+   Documentation layout
+   ========================================= */
+
+.site-layout {
+    display: grid;
+    grid-template-columns: 260px minmax(0, 1fr);
+    max-width: 1440px;
+    min-height: calc(100vh - 72px);
+    margin: auto;
+}
+
+/* =========================================
+   Sidebar navigation
+   ========================================= */
+
+.site-sidebar {
+    padding: 32px 20px;
+    border-right: 1px solid var(--border);
+    background: #f8fafc;
+}
+
+.nav-heading {
+    color: var(--muted);
+    font-size: 0.72rem;
+    font-weight: 700;
+    letter-spacing: 0.08em;
+    text-transform: uppercase;
+}
+
+.site-sidebar a {
+    display: block;
+    padding: 10px 12px;
+    margin: 4px 0;
+    border-radius: 6px;
+    color: var(--text);
+    text-decoration: none;
+    font-size: 0.92rem;
+    transition: background 0.2s;
+}
+
+.site-sidebar a:hover {
+    background: #e2e8f0;
+}
+
+.site-sidebar a[aria-current="page"] {
+    background: #dbeafe;
+    color: #1e40af;
+    font-weight: 600;
+    box-shadow: inset 3px 0 var(--blue);
+}
+
+/* Expandable navigation groups */
+
+.nav-group {
+    margin-bottom: 20px;
+}
+
+.nav-group summary {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 8px;
+    cursor: pointer;
+    list-style: none;
+    padding: 10px 12px;
+    margin: 0 0 6px;
+    border-radius: 6px;
+    user-select: none;
+    transition: background 0.2s;
+}
+
+.nav-group summary::-webkit-details-marker {
+    display: none;
+}
+
+.nav-group summary::after {
+    content: "";
+    width: 7px;
+    height: 7px;
+    flex-shrink: 0;
+    border-right: 2px solid currentColor;
+    border-bottom: 2px solid currentColor;
+    transform: rotate(-45deg);
+    transition: transform 0.2s;
+}
+
+.nav-group[open] summary::after {
+    transform: rotate(45deg);
+}
+
+.nav-group summary:hover {
+    background: #e2e8f0;
+    color: var(--navy);
+}
+
+.nav-group summary:focus-visible {
+    outline: 3px solid var(--blue);
+    outline-offset: 3px;
+}
+
+/* =========================================
+   Main content
+   ========================================= */
+
+.site-main {
+    min-width: 0;
+    padding: 40px clamp(20px, 5vw, 64px);
+    background: var(--surface);
+}
+
+.content-inner {
+    max-width: 960px;
+    margin: auto;
+}
+
+.breadcrumb {
+    color: var(--muted);
+    font-size: 0.85rem;
+    margin-bottom: 28px;
+}
+
+.breadcrumb a {
+    text-decoration: none;
+}
+
+.breadcrumb a:hover {
+    text-decoration: underline;
+}
+
+.page-intro {
+    color: var(--muted);
+    font-size: 1.1rem;
+    max-width: 700px;
+    margin-bottom: 32px;
+}
+
+/* =========================================
+   Homepage topic cards
+   ========================================= */
+
+.topic-grid {
+    display: grid;
+    grid-template-columns: repeat(
+        auto-fit, minmax(min(240px, 100%), 1fr)
+    );
+    gap: 24px;
+    margin: 32px 0;
+}
+
+.topic-card,
+.topic-card:visited {
+    display: flex;
+    flex-direction: column;
+    padding: 26px;
+    border: 1px solid var(--border);
+    border-radius: var(--radius);
+    background: var(--surface);
+    color: var(--text);
+    text-decoration: none;
+    transition:
+        border-color 0.2s,
+        box-shadow 0.2s,
+        transform 0.2s;
+}
+
+.topic-card:hover {
+    border-color: var(--blue);
+    box-shadow: 0 6px 24px rgba(20, 45, 72, 0.08);
+    transform: translateY(-2px);
+}
+
+.topic-card:focus-visible {
+    outline: 3px solid var(--blue);
+    outline-offset: 4px;
+}
+
+.topic-icon {
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    width: 44px;
+    height: 44px;
+    background: var(--blue-light);
+    color: var(--blue);
+    border-radius: 10px;
+    font-size: 22px;
+    margin-bottom: 18px;
+}
+
+.topic-card h3 {
+    font-size: 1.25rem;
+    margin: 0 0 12px;
+}
+
+.topic-card p {
+    color: var(--muted);
+    font-size: 0.95rem;
+    flex: 1;
+}
+
+.card-link {
+    color: var(--blue);
+    font-size: 0.9rem;
+    font-weight: 600;
+}
+
+.topic-card:hover .card-link {
+    text-decoration: underline;
+}
+
+/* =========================================
+   DITA topic content
+   ========================================= */
+
+article {
+    max-width: 800px;
+}
+
+.conbody,
+.taskbody,
+.refbody {
+    margin-top: 24px;
+}
+
+.note {
+    background: var(--blue-light);
+    border-left: 4px solid var(--blue);
+    padding: 16px 20px;
+    border-radius: 4px;
+    margin: 24px 0;
+}
+
+.related-links {
+    border-top: 1px solid var(--border);
+    padding-top: 24px;
+    margin-top: 32px;
+}
+
+pre {
+    overflow-x: auto;
+    background: var(--background);
+    border: 1px solid var(--border);
+    padding: 20px;
+    border-radius: 8px;
+}
+
+img {
+    max-width: 100%;
+    height: auto;
+}
+
+/* =========================================
+   Footer
+   ========================================= */
+
+.site-footer {
+    border-top: 1px solid var(--border);
+    margin-top: 64px;
+    padding: 24px 0;
+    color: var(--muted);
+    font-size: 0.85rem;
+}
+
+.site-footer a {
+    display: inline-block;
+    margin-right: 16px;
+    margin-bottom: 8px;
+}
+
+/* =========================================
+   Keyboard accessibility
+   ========================================= */
+
+.skip-link {
+    position: absolute;
+    top: -100px;
+    left: 16px;
+    background: white;
+    color: var(--navy);
+    padding: 12px 20px;
+    border-radius: 6px;
+    z-index: 1000;
+}
+
+.skip-link:focus {
+    top: 10px;
+}
+
+/* =========================================
+   Tablet layout
+   ========================================= */
+
+@media (min-width: 769px) and (max-width: 1100px) {
+
+    .site-layout {
+        grid-template-columns: 220px minmax(0, 1fr);
+    }
+
+    .site-main {
+        padding: 32px;
+    }
+
+    .site-sidebar {
+        padding: 24px 14px;
+    }
+}
+
+/* =========================================
+   Mobile layout
+   ========================================= */
+
+@media (max-width: 768px) {
+
+    .site-layout {
+        grid-template-columns: 1fr;
+    }
+
+    .site-sidebar {
+        border-right: none;
+        border-bottom: 1px solid var(--border);
+        padding: 12px 16px;
+    }
+
+    .nav-group {
+        margin-bottom: 10px;
+    }
+
+    .site-header {
+        padding: 16px 20px;
+    }
+
+    .header-inner {
+        gap: 10px;
+    }
+
+    .site-main {
+        padding: 28px 20px;
+    }
+
+    .topic-grid {
+        grid-template-columns: 1fr;
+        gap: 16px;
+    }
+
+    .topic-card {
+        padding: 22px;
+    }
+
+    .breadcrumb {
+        margin-bottom: 20px;
+    }
+
+    .site-footer {
+        margin-top: 40px;
+    }
+}
+
+/* Small mobile screens */
+
+@media (max-width: 380px) {
+
+    .site-brand,
+    .site-brand:visited {
+        font-size: 1.2rem;
+    }
+
+    .site-header .site-label {
+        padding: 6px 8px;
+    }
+
+    .site-main {
+        padding: 24px 16px;
+    }
+
+    .topic-card {
+        padding: 18px;
+    }
+}
+
+/* =========================================
+   Reduced motion accessibility
+   ========================================= */
+
+@media (prefers-reduced-motion: reduce) {
+
+    html {
+        scroll-behavior: auto;
+    }
+
+    * {
+        transition: none !important;
+    }
+
+    .topic-card:hover {
+        transform: none;
+    }
+}
