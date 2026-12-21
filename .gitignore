@@ -1,0 +1,12 @@
+# Generated documentation
+/out/
+
+# Temporary processing files
+/temp/
+
+# Local Oxygen project configuration
+*.xpr
+
+# Windows system files
+Thumbs.db
+Desktop.ini

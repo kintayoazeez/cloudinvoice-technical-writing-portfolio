@@ -1,0 +1,12 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE concept PUBLIC "-//OASIS//DTD DITA Concept//EN" "concept.dtd">
+<concept id="invoice-rejection">
+    <title>Invoice rejection</title>
+    <shortdesc>Assigned approvers can reject submitted invoices and return them to employees for
+        correction.</shortdesc>
+    <conbody>
+        <p conkeyref="shared-notes/rejection-reason"/>
+        <p>Employees can review the rejection reason, correct rejected invoices, and resubmit them
+            for approval.</p>
+    </conbody>
+</concept>

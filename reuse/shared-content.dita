@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE concept PUBLIC "-//OASIS//DTD DITA Concept//EN" "concept.dtd">
+<concept id="shared-content">
+    <title>Shared content</title>
+    <shortdesc>Reusable content for CloudInvoice documentation.</shortdesc>
+    <conbody>
+        <p id="rejection-reason">Approvers must provide a rejection reason when rejecting an invoice.</p>
+    </conbody>
+</concept>

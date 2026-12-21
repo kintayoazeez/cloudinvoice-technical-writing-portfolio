@@ -1,0 +1,10 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE map PUBLIC "-//OASIS//DTD DITA Map//EN" "map.dtd">
+<map>
+    <title>CloudInvoice Help</title>
+    <keydef keys="shared-notes"
+        href="reuse/shared-content.dita"/>
+    <topicref keys="invoice-rejection"
+        href="topics/invoice-rejection.dita"/>
+    <topicref href="topics/invoice-correction.dita"/>
+</map>

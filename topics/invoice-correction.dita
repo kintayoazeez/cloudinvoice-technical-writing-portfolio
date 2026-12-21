@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE concept PUBLIC "-//OASIS//DTD DITA Concept//EN" "concept.dtd">
+<concept id="invoice-correction">
+    <title>Invoice correction</title>
+    <shortdesc>Employees can correct rejected invoices and resubmit them for approval.</shortdesc>
+    <conbody>
+        <p>Review the rejection reason before correcting the invoice.
+            After correcting the invoice, resubmit it for approval.</p>
+        <p>For more information, see <xref keyref="invoice-rejection"/>.</p>
+    </conbody>
+</concept>
