@@ -8,6 +8,28 @@ CloudInvoice is a fictional SaaS invoice approval application used to demonstrat
 
 The project focuses on invoice rejection, correction and resubmission for approval.
 
+## Live documentation
+
+Explore the published CloudInvoice product help:
+
+[**View CloudInvoice Help**](https://kintayoazeez.github.io/cloudinvoice-technical-writing-portfolio/)
+
+The documentation was authored using DITA/XML in Oxygen XML Editor, validated using Oxygen and standalone DITA Open Toolkit, and transformed into HTML5 using DITA-OT 4.4.1 with Eclipse Temurin Java 17.
+
+The generated documentation is hosted on GitHub Pages over HTTPS.
+
+The publishing workflow demonstrates:
+
+- Structured XML authoring
+- Single-source documentation publishing
+- Key-based content reuse
+- Cross-reference resolution
+- Command-line validation and publishing
+- Git and GitHub version control
+- Public documentation deployment
+- Documentation quality assurance
+- Third-party licensing and attribution
+
 ## Project objectives
 
 - Communicate product functionality accurately and clearly.
