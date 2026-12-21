@@ -1,4 +1,3 @@
-
 # CloudInvoice — Technical Writing & Content Design Portfolio
 
 An independent technical writing and content design project for a fictional SaaS invoice approval application.
@@ -11,6 +10,36 @@ This portfolio demonstrates structured authoring, DITA/XML, content reuse, docum
 
 The Help Center features a professional, responsive documentation interface generated from DITA source content using standalone DITA-OT.
 
+## Visual Portfolio
+
+### Published Help Center
+
+[![CloudInvoice Help Center desktop homepage](screenshots/publishing/styled-live-homepage.png)](https://kintayoazeez.github.io/cloudinvoice-technical-writing-portfolio/)
+
+The published interface presents DITA-generated documentation with responsive navigation and a consistent visual hierarchy.
+
+### Documentation and responsive layout
+
+| Evidence | Demonstrated competency |
+| --- | --- |
+| [Invoice rejection](screenshots/publishing/styled-live-invoice-rejection.png) | Rendered reusable content and product guidance |
+| [Invoice correction](screenshots/publishing/styled-live-invoice-correction.png) | User-focused guidance and key-based cross-references |
+| [Mobile layout](screenshots/publishing/styled-live-mobile.png) | Responsive documentation delivery |
+
+<img src="screenshots/publishing/styled-live-mobile.png" alt="CloudInvoice Help Center mobile layout" width="280">
+
+### Version control and release evidence
+
+| Evidence | Demonstrated competency |
+| --- | --- |
+| [Merged pull request](screenshots/version-control/website-pr-merged.png) | Branch-based change management |
+| [Successful deployment](screenshots/version-control/styled-pages-deployment.png) | GitHub Pages release verification |
+| [Documentation QA report](qa/validation-report.md) | Validation, troubleshooting, publishing and manual production testing |
+
+[View the website customization pull request](https://github.com/kintayoazeez/cloudinvoice-technical-writing-portfolio/pull/1).
+
+Oxygen authoring and validation screenshots are retained locally pending clarification of public sharing permissions. The public website uses standalone DITA-OT output, not evaluation-version WebHelp output.
+
 ## Project Objectives
 
 - Create clear, accurate and user-focused product documentation.
@@ -19,7 +48,7 @@ The Help Center features a professional, responsive documentation interface gene
 - Maintain consistency between product documentation and user interface content.
 - Apply documentation validation and quality assurance practices.
 - Manage documentation changes using Git and GitHub.
-- Publish accessible and responsive online documentation.
+- Publish responsive online documentation with accessibility considerations.
 - Demonstrate UX writing and content design judgment.
 
 ## Tools and Technologies
@@ -79,6 +108,13 @@ The Help Center features a professional, responsive documentation interface gene
     |   |-- NOTICES.txt
     |   |-- THIRD-PARTY-NOTICES.txt
     |   |-- .nojekyll
+    |
+    |-- qa/
+    |   |-- validation-report.md
+    |
+    |-- screenshots/
+    |   |-- publishing/
+    |   |-- version-control/
     |
     |-- .gitignore
     |-- README.md
@@ -213,6 +249,8 @@ Local browser testing covers:
 - Responsive layout behavior.
 
 These checks support documentation quality and usability without claiming formal accessibility certification or measured usability outcomes.
+
+[Read the complete documentation QA report](qa/validation-report.md).
 
 ## Version Control and Collaboration
 
