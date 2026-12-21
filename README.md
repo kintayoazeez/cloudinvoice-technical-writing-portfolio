@@ -38,7 +38,31 @@ The published interface presents DITA-generated documentation with responsive na
 
 [View the website customization pull request](https://github.com/kintayoazeez/cloudinvoice-technical-writing-portfolio/pull/1).
 
-Oxygen authoring and validation screenshots are retained locally pending clarification of public sharing permissions. The public website uses standalone DITA-OT output, not evaluation-version WebHelp output.
+### Oxygen XML Editor — structured authoring
+
+![DITA map in Oxygen XML Editor Text mode](screenshots/authoring/dita-map-text.png)
+
+The DITA map organizes documentation topics and defines keys for reusable content and cross-references.
+
+![Invoice rejection DITA source showing conkeyref](screenshots/authoring/invoice-rejection-text.png)
+
+The invoice rejection topic uses `conkeyref` to reference centrally maintained content.
+
+| Evidence | Demonstrated competency |
+| --- | --- |
+| [Invoice rejection — Author mode](screenshots/authoring/invoice-rejection-author.png) | Structured authoring and rendered reusable content |
+| [Shared content — Author mode](screenshots/authoring/shared-content-author.png) | Centralized content maintenance |
+
+### Validation and publishing evidence
+
+![Successful DITA map validation in Oxygen XML Editor](screenshots/quality-assurance/dita-map-validation.png)
+
+| Evidence | Demonstrated competency |
+| --- | --- |
+| [DITA map validation](screenshots/quality-assurance/dita-map-validation.png) | Documentation validation and completeness checks |
+| [Successful WebHelp transformation](screenshots/quality-assurance/webhelp-build-success.png) | Local publishing verification and transformation log review |
+
+Oxygen XML Editor was used for structured authoring, DITA validation and local WebHelp publishing verification. The public Help Center was generated using standalone DITA-OT 4.4.1 and enhanced with custom CSS, JavaScript and PowerShell automation. Evaluation-version WebHelp output is not hosted on the public website.
 
 ## Project Objectives
 
@@ -113,7 +137,9 @@ Oxygen authoring and validation screenshots are retained locally pending clarifi
     |   |-- validation-report.md
     |
     |-- screenshots/
+    |   |-- authoring/
     |   |-- publishing/
+    |   |-- quality-assurance/
     |   |-- version-control/
     |
     |-- .gitignore

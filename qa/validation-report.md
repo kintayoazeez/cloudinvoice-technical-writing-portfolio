@@ -45,6 +45,10 @@ Oxygen displayed a successful validation status. The previously reported errors 
 
 The results support the suspected mixed-map context explanation, although the exact root cause was not independently confirmed.
 
+### Validation evidence
+
+![Successful DITA map validation](../screenshots/quality-assurance/dita-map-validation.png)
+
 ## 3. Content reuse and cross-reference verification
 
 The following functionality was verified:
@@ -52,16 +56,25 @@ The following functionality was verified:
 - DITA map topic organization
 - Key definitions and key resolution
 - Reusable rejection reason content
-- Content reference resolution through conkeyref
+- Content reference resolution through `conkeyref`
 - Key-based cross-references between documentation topics
 - Consistent rejection terminology
+
+### Structured authoring evidence
+
+| Evidence | Demonstrated competency |
+| --- | --- |
+| [DITA map in Text mode](../screenshots/authoring/dita-map-text.png) | Information architecture and key definitions |
+| [Invoice rejection in Text mode](../screenshots/authoring/invoice-rejection-text.png) | Content reuse implementation |
+| [Invoice rejection in Author mode](../screenshots/authoring/invoice-rejection-author.png) | Structured authoring and rendered content |
+| [Shared content in Author mode](../screenshots/authoring/shared-content-author.png) | Centralized content maintenance |
 
 ## 4. WebHelp publishing verification
 
 A local WebHelp Responsive transformation was performed to evaluate the publishing workflow.
 
 | Check | Result |
-|---|---|
+| --- | --- |
 | Oxygen XML WebHelp version | 29.0 |
 | DITA-OT version | 4.4.1 |
 | Build duration | 21 seconds |
@@ -72,7 +85,11 @@ A local WebHelp Responsive transformation was performed to evaluate the publishi
 
 The generated output was reviewed for topic rendering, reusable content, cross-references, navigation, search functionality and light and dark display modes.
 
-Evaluation-version WebHelp output is not distributed through the public repository.
+### Publishing evidence
+
+![Successful WebHelp transformation](../screenshots/quality-assurance/webhelp-build-success.png)
+
+The screenshot documents local publishing verification. The evaluation-version WebHelp website itself is not distributed through the public repository.
 
 ## 5. Standalone HTML5 publishing
 
@@ -94,7 +111,7 @@ The website customization did not require modifications to the DITA source conte
 The following manual checks passed during the production website review:
 
 | Test | Result |
-|---|---|
+| --- | --- |
 | Public website accessibility | Pass |
 | HTTPS connection | Pass |
 | Homepage rendering | Pass |
@@ -133,9 +150,24 @@ The release workflow included:
 
 - [Merged pull request](../screenshots/version-control/website-pr-merged.png)
 - [Successful deployment](../screenshots/version-control/styled-pages-deployment.png)
-- [Pull request on GitHub](https://github.com/kintayoazeez/cloudinvoice-technical-writing-portfolio/pull/1)
+- [Website customization pull request](https://github.com/kintayoazeez/cloudinvoice-technical-writing-portfolio/pull/1)
 
-## 8. Scope and limitations
+## 8. Portfolio verification
+
+The public repository was reviewed for:
+
+- README rendering
+- Screenshot visibility
+- Evidence link functionality
+- QA report accessibility
+- Documentation source accessibility
+- UX writing case study accessibility
+- Signed-out repository access
+- Continued availability of the live Help Center
+
+The initial visual portfolio release passed 12 feature branch checks and six final public repository checks.
+
+## 9. Scope and limitations
 
 This report documents quality assurance activities performed for an independent fictional SaaS documentation project.
 
@@ -143,12 +175,14 @@ Validation and functional testing were performed by the project author. The pull
 
 The project has not undergone formal usability testing or comprehensive accessibility certification.
 
-Oxygen authoring and validation screenshots are retained locally pending clarification of public sharing permissions.
+Oxygen XML Editor was used for structured authoring, DITA validation and local WebHelp publishing verification. The public Help Center uses standalone DITA-OT HTML5 output enhanced with custom CSS, JavaScript and PowerShell automation.
 
-## 9. Conclusion
+## 10. Conclusion
 
 The DITA documentation passed the final Oxygen completeness check, and the standalone HTML5 documentation was successfully published and deployed.
 
 Manual production checks confirmed the expected documentation content, navigation, responsive layout and content reuse behavior within the tested scope.
+
+The accompanying visual evidence demonstrates structured authoring, content reuse, validation, publishing, version control and documentation delivery.
 
 [View the live CloudInvoice Help Center](https://kintayoazeez.github.io/cloudinvoice-technical-writing-portfolio/)
