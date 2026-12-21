@@ -1,0 +1,22 @@
+CloudInvoice Help — Third-Party Attribution
+
+The HTML5 documentation in this directory was generated using standalone DITA Open Toolkit (DITA-OT), version 4.4.1.
+
+The following stylesheets are unmodified copies of assets from the DITA-OT HTML5 plugin:
+
+- commonltr.css
+- commonrtl.css
+
+Original copyright and attribution notices have been preserved.
+
+The accompanying LICENSE.txt and NOTICES.txt files provide the DITA Open Toolkit license and third-party notices.
+
+DITA Open Toolkit:
+https://www.dita-ot.org/
+
+Apache License, Version 2.0:
+https://www.apache.org/licenses/LICENSE-2.0
+
+The original CloudInvoice documentation is an independent technical writing portfolio project by Abdulazeez Atoyebi.
+
+CloudInvoice is a fictional product.
